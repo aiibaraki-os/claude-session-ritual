@@ -45,13 +45,13 @@ Skills are an open format, so the same folder also works in other tools that sup
 
 Want to know why each line is there? [`rituals.md`](rituals.md) and [`failure-log.md`](failure-log.md) explain them, with real examples.
 
-## Waiting for Claude Duet?
+## Claude Duet and this repository
 
-On October 21, 2026, Anthropic announced Claude Duet: an agent that sends you a morning brief and messages you when something needs your attention. It is starting with Pro and Max users in the US, through a waitlist.
+Since December 10, 2026, Claude Duet is included in Pro, Max, Ultra, and Team plans in supported countries, with no waitlist ([Anthropic's page](https://claude.com/resources/articles/claude-duet)). They do different jobs:
 
-If Duet hasn't reached you yet, you can start the same daily rhythm today with Claude Code. The two rituals in this repository are the first step: Claude opens each session with where you left off, and closes with one line for next time.
-
-When Duet does reach you, nothing you set up here is wasted. Duet carries over the memory and skills in your Claude account. A `CLAUDE.md` file stays in its project folder, so ask Claude in a chat to remember the rules that matter most (you can review them under Settings > Memory). Those come with you: what Claude may do without asking, which numbers it must never make up, and when a project should stop.
+- **Claude Duet** watches your connected apps, sends you a short morning brief, and messages you during the day only when something needs your attention.
+- **This repository** keeps the handoff between sessions in plain files you own: which decision is current, what was promised and by when, and which mistake already happened twice.
+- **They work together.** Duet carries over the memory and skills in your Claude account, so the [skill version](#prefer-a-skill-claudeai-about-2-minutes) comes with you. A `CLAUDE.md` file stays in its project folder, so ask Claude in a chat to remember the rules that matter most (you can review them under Settings > Memory).
 
 *This repository is not affiliated with Anthropic. Claude and Claude Duet are Anthropic products.*
 
