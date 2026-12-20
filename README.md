@@ -59,18 +59,6 @@ Since December 10, 2026, Claude Duet is included in Pro, Max, Ultra, and Team pl
 
 These are 2 of the 8 parts of a personal AI system we have run every day for 15 months. Every part was kept or rewritten based on what actually failed. The examples in the failure log come from that real log, with identifying details removed.
 
-The full system also includes:
-
-- an AI that messages you first every morning,
-- a real-numbers file so your AI can't make numbers up,
-- quit lines for projects,
-- a second-opinion review before big decisions,
-- a 7-day setup plan.
-
-It is available as the **AI-OS Starter Kit**: https://aiibaraki.gumroad.com/l/ai-messages-you-first
-
-You don't need the kit to use anything in this repository.
-
 ## License
 
 MIT. Use it, change it, and share it.
